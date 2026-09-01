@@ -1,0 +1,184 @@
+[ 4853550ms] [ERROR] ./src/app/page.tsx:4:1
+Export FixedRecruitBnr doesn't exist in target module
+   2 |
+   3 | import { useEffect, useRef } from "react";
+>  4 | import {
+     | ^^^^^^^
+>  5 |   Episode,
+     | ^^^^^^^^^^
+>  6 |   FixedRecruitBnr,
+     | ^^^^^^^^^^^^^^^^^^
+>  7 |   Footer,
+     | ^^^^^^^^^
+>  8 |   Header,
+     | ^^^^^^^^^
+>  9 |   Journal,
+     | ^^^^^^^^^^
+> 10 |   LoadOverlay,
+     | ^^^^^^^^^^^^^^
+> 11 |   MainVisual,
+     | ^^^^^^^^^^^^^
+> 12 |   Message,
+     | ^^^^^^^^^^
+> 13 |   News,
+     | ^^^^^^^
+> 14 |   Service,
+     | ^^^^^^^^^^
+> 15 |   Staff,
+     | ^^^^^^^^
+> 16 | } from "@/components/irodori-sections";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  17 |
+  18 | export default function Home() {
+  19 |   const ran = useRef(false);
+
+The export FixedRecruitBnr was not found in module [project]/src/components/irodori-sections.tsx [app-client] (ecmascript).
+Did you mean to import Recruit?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component] @ http://localhost:3200/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[ 4853551ms] [ERROR] ./src/app/page.tsx:4:1
+Export FixedRecruitBnr doesn't exist in target module
+   2 |
+   3 | import { useEffect, useRef } from "react";
+>  4 | import {
+     | ^^^^^^^
+>  5 |   Episode,
+     | ^^^^^^^^^^
+>  6 |   FixedRecruitBnr,
+     | ^^^^^^^^^^^^^^^^^^
+>  7 |   Footer,
+     | ^^^^^^^^^
+>  8 |   Header,
+     | ^^^^^^^^^
+>  9 |   Journal,
+     | ^^^^^^^^^^
+> 10 |   LoadOverlay,
+     | ^^^^^^^^^^^^^^
+> 11 |   MainVisual,
+     | ^^^^^^^^^^^^^
+> 12 |   Message,
+     | ^^^^^^^^^^
+> 13 |   News,
+     | ^^^^^^^
+> 14 |   Service,
+     | ^^^^^^^^^^
+> 15 |   Staff,
+     | ^^^^^^^^
+> 16 | } from "@/components/irodori-sections";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  17 |
+  18 | export default function Home() {
+  19 |   const ran = useRef(false);
+
+The export FixedRecruitBnr was not found in module [project]/src/components/irodori-sections.tsx [app-ssr] (ecmascript).
+Did you mean to import Recruit?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component] @ http://localhost:3200/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[ 4853803ms] [ERROR] ./src/app/page.tsx:4:1
+Export FixedRecruitBnr doesn't exist in target module
+   2 |
+   3 | import { useEffect, useRef } from "react";
+>  4 | import {
+     | ^^^^^^^
+>  5 |   Episode,
+     | ^^^^^^^^^^
+>  6 |   FixedRecruitBnr,
+     | ^^^^^^^^^^^^^^^^^^
+>  7 |   Footer,
+     | ^^^^^^^^^
+>  8 |   Header,
+     | ^^^^^^^^^
+>  9 |   Journal,
+     | ^^^^^^^^^^
+> 10 |   LoadOverlay,
+     | ^^^^^^^^^^^^^^
+> 11 |   MainVisual,
+     | ^^^^^^^^^^^^^
+> 12 |   Message,
+     | ^^^^^^^^^^
+> 13 |   News,
+     | ^^^^^^^
+> 14 |   Service,
+     | ^^^^^^^^^^
+> 15 |   Staff,
+     | ^^^^^^^^
+> 16 | } from "@/components/irodori-sections";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  17 |
+  18 | export default function Home() {
+  19 |   const ran = useRef(false);
+
+The export FixedRecruitBnr was not found in module [project]/src/components/irodori-sections.tsx [app-client] (ecmascript).
+Did you mean to import Recruit?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component] @ http://localhost:3200/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[ 4853804ms] [ERROR] ./src/app/page.tsx:4:1
+Export FixedRecruitBnr doesn't exist in target module
+   2 |
+   3 | import { useEffect, useRef } from "react";
+>  4 | import {
+     | ^^^^^^^
+>  5 |   Episode,
+     | ^^^^^^^^^^
+>  6 |   FixedRecruitBnr,
+     | ^^^^^^^^^^^^^^^^^^
+>  7 |   Footer,
+     | ^^^^^^^^^
+>  8 |   Header,
+     | ^^^^^^^^^
+>  9 |   Journal,
+     | ^^^^^^^^^^
+> 10 |   LoadOverlay,
+     | ^^^^^^^^^^^^^^
+> 11 |   MainVisual,
+     | ^^^^^^^^^^^^^
+> 12 |   Message,
+     | ^^^^^^^^^^
+> 13 |   News,
+     | ^^^^^^^
+> 14 |   Service,
+     | ^^^^^^^^^^
+> 15 |   Staff,
+     | ^^^^^^^^
+> 16 | } from "@/components/irodori-sections";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  17 |
+  18 | export default function Home() {
+  19 |   const ran = useRef(false);
+
+The export FixedRecruitBnr was not found in module [project]/src/components/irodori-sections.tsx [app-ssr] (ecmascript).
+Did you mean to import Recruit?
+All exports of the module are statically known (It doesn't have dynamic exports). So it's known statically that the requested export doesn't exist.
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component] @ http://localhost:3200/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272

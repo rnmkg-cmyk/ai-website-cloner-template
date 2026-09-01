@@ -1,0 +1,342 @@
+- generic [active] [ref=e1]:
+  - link "訪問看護ステーション いろどり" [ref=e3] [cursor=pointer]:
+    - /url: /
+    - generic [ref=e4]: いろどり
+    - generic [ref=e5]: 訪問看護ステーション
+  - generic [ref=e6]:
+    - banner [ref=e7]:
+      - generic [ref=e8]:
+        - heading "訪問看護ステーション いろどり" [level=1] [ref=e9]:
+          - link "訪問看護ステーション いろどり" [ref=e10] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e11]: いろどり
+            - generic [ref=e12]: 訪問看護ステーション
+        - generic [ref=e13]:
+          - navigation [ref=e14]:
+            - list [ref=e15]:
+              - listitem [ref=e16]:
+                - link "私たちについて About" [ref=e17] [cursor=pointer]:
+                  - /url: /#message
+                  - generic [ref=e18]: 私たちについて
+                  - generic [ref=e19]: About
+              - listitem [ref=e20]:
+                - link "サービス Service" [ref=e21] [cursor=pointer]:
+                  - /url: /#service
+                  - generic [ref=e22]: サービス
+                  - generic [ref=e23]: Service
+              - listitem [ref=e24]:
+                - link "採用情報 Recruit" [ref=e25] [cursor=pointer]:
+                  - /url: /#staff
+                  - generic [ref=e26]: 採用情報
+                  - generic [ref=e27]: Recruit
+              - listitem [ref=e28]:
+                - link "会社概要 Company" [ref=e29] [cursor=pointer]:
+                  - /url: /#footer
+                  - generic [ref=e30]: 会社概要
+                  - generic [ref=e31]: Company
+              - listitem [ref=e32]:
+                - link "お知らせ News" [ref=e33] [cursor=pointer]:
+                  - /url: /#journal
+                  - generic [ref=e34]: お知らせ
+                  - generic [ref=e35]: News
+          - paragraph [ref=e36]:
+            - link "公式LINE" [ref=e37] [cursor=pointer]:
+              - /url: "#"
+          - text: 公式LINEで相談 いろどり採用
+      - generic [ref=e38]:
+        - heading "訪問看護ステーション いろどり" [level=1] [ref=e39]:
+          - link "訪問看護ステーション いろどり" [ref=e40] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e41]: いろどり
+            - generic [ref=e42]: 訪問看護ステーション
+        - generic [ref=e43]:
+          - navigation [ref=e44]:
+            - list [ref=e45]:
+              - listitem [ref=e46]:
+                - link "私たちについて" [ref=e47] [cursor=pointer]:
+                  - /url: /#message
+                  - generic [ref=e48]: 私たちについて
+              - listitem [ref=e49]:
+                - link "サービス" [ref=e50] [cursor=pointer]:
+                  - /url: /#service
+                  - generic [ref=e51]: サービス
+              - listitem [ref=e52]:
+                - link "採用情報" [ref=e53] [cursor=pointer]:
+                  - /url: /#staff
+                  - generic [ref=e54]: 採用情報
+              - listitem [ref=e55]:
+                - link "会社概要" [ref=e56] [cursor=pointer]:
+                  - /url: /#footer
+                  - generic [ref=e57]: 会社概要
+              - listitem [ref=e58]:
+                - link "お知らせ" [ref=e59] [cursor=pointer]:
+                  - /url: /#journal
+                  - generic [ref=e60]: お知らせ
+          - paragraph [ref=e61]:
+            - link "公式LINE" [ref=e62] [cursor=pointer]:
+              - /url: "#"
+    - generic [ref=e63]:
+      - listbox [ref=e68]:
+        - option "訪問看護ステーションいろどりのイメージ" [ref=e69]:
+          - img "訪問看護ステーションいろどりのイメージ" [ref=e71]
+        - option [ref=e72]:
+          - img [ref=e74]
+        - option [ref=e75]:
+          - img [ref=e77]
+      - paragraph [ref=e78]:
+        - text: あなたの人生に、
+        - generic [ref=e79]: 彩り
+        - text: を。
+    - main [ref=e80]:
+      - generic [ref=e81]:
+        - heading "お知らせ" [level=2] [ref=e82]:
+          - generic [ref=e83]: お知らせ
+        - generic [ref=e84]:
+          - list:
+            - listitem [ref=e85]:
+              - link "スタッフ募集中！ご相談・ご応募は公式LINEからお気軽にどうぞ。" [ref=e86] [cursor=pointer]:
+                - /url: "#"
+                - paragraph [ref=e87]: スタッフ募集中！ご相談・ご応募は公式LINEからお気軽にどうぞ。
+        - paragraph [ref=e88]:
+          - img [ref=e89]
+      - generic [ref=e92]:
+        - generic [ref=e93]:
+          - heading "情熱と愛のある訪問看護" [level=2] [ref=e94]
+          - generic [ref=e95]:
+            - paragraph [ref=e96]:
+              - text: あなたの人生に彩りを。
+              - text: らしく生きるを支える
+            - paragraph [ref=e97]: 病気や障がいがあっても、住み慣れたおうちで、その人らしく過ごせるように。わたしたちは、利用者さん一人ひとりの「こうありたい」に寄り添い、暮らしに小さな彩りを添えていく訪問看護を大切にしています。
+            - paragraph [ref=e98]: 精神疾患・発達障がい・脳血管障がい・神経難病など、幅広い年齢層・症状の方へ。情熱と愛をもって、ご本人とご家族の毎日を支えます。
+            - paragraph [ref=e99]:
+              - link "いろどりについて" [ref=e100] [cursor=pointer]:
+                - /url: "#"
+                - generic [ref=e102]: いろどりについて
+        - generic [ref=e103]:
+          - paragraph [ref=e104]:
+            - img "訪問看護ステーションいろどりの理念イメージ" [ref=e105]
+          - paragraph [ref=e106]:
+            - img "訪問看護ステーションいろどりの理念イメージ" [ref=e107]
+      - generic [ref=e108]:
+        - paragraph [ref=e109]:
+          - img "訪問看護とリハビリのイメージ" [ref=e110]
+        - generic [ref=e112]:
+          - heading "おうちで受けられる、看護とリハビリ。" [level=2] [ref=e113]
+          - paragraph [ref=e114]: 看護師・理学療法士(PT)・作業療法士(OT)が連携し、医療的ケアから日常動作のリハビリ、こころのケアまで、ご自宅で総合的に支えます。精神疾患・発達障がい・脳血管障がい・神経難病など、幅広い年齢・症状に対応します。
+          - paragraph [ref=e115]:
+            - link "サービスの詳細へ" [ref=e116] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e118]: サービスの詳細へ
+      - generic [ref=e119]:
+        - generic [ref=e120]:
+          - heading "IRODORI VOICE ／ 利用者さんの声" [level=2] [ref=e121]
+          - paragraph [ref=e122]: 「○○したい」「家に帰りたい」——そんな願いに寄り添う中で出会った、暮らしの中の小さな彩りのエピソードをご紹介します。
+        - listbox [ref=e126]:
+          - paragraph [ref=e127]:
+            - link [ref=e128] [cursor=pointer]:
+              - /url: /episode/#episode02
+              - img [ref=e130]
+          - paragraph [ref=e131]:
+            - link [ref=e132] [cursor=pointer]:
+              - /url: /episode/#episode03
+              - img [ref=e134]
+          - option "利用者さんとの時間" [ref=e135]:
+            - link "利用者さんとの時間" [ref=e136] [cursor=pointer]:
+              - /url: /episode/#episode01
+              - img "利用者さんとの時間" [ref=e138]
+          - option [ref=e139]:
+            - link [ref=e140] [cursor=pointer]:
+              - /url: /episode/#episode02
+              - img [ref=e142]
+          - option [ref=e143]:
+            - link [ref=e144] [cursor=pointer]:
+              - /url: /episode/#episode03
+              - img [ref=e146]
+          - option [ref=e147]:
+            - link [ref=e148] [cursor=pointer]:
+              - /url: /episode/#episode01
+              - img [ref=e150]
+          - option [ref=e151]:
+            - link [ref=e152] [cursor=pointer]:
+              - /url: /episode/#episode02
+              - img [ref=e154]
+          - option [ref=e155]:
+            - link [ref=e156] [cursor=pointer]:
+              - /url: /episode/#episode03
+              - img [ref=e158]
+          - paragraph [ref=e159]:
+            - link [ref=e160] [cursor=pointer]:
+              - /url: /episode/#episode01
+              - img [ref=e162]
+          - paragraph [ref=e163]:
+            - link [ref=e164] [cursor=pointer]:
+              - /url: /episode/#episode02
+              - img [ref=e166]
+      - generic [ref=e168]:
+        - paragraph [ref=e169]:
+          - img "いろどりのスタッフイメージ" [ref=e171]
+        - generic [ref=e172]:
+          - heading "いろどりのスタッフ" [level=2] [ref=e173]
+          - paragraph [ref=e174]: IRODORI STAFF
+        - generic [ref=e175]:
+          - paragraph [ref=e176]: いろどりの財産は、その人“らしさ”を支える専門職のチーム。看護・リハビリ・こころのケアの仲間をご紹介します。
+          - paragraph [ref=e177]:
+            - link "スタッフ紹介へ" [ref=e178] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e180]: スタッフ紹介へ
+      - generic [ref=e182]:
+        - generic [ref=e183]:
+          - heading "お知らせ・Instagram" [level=2] [ref=e184]
+          - paragraph [ref=e185]: いろどりの最新情報・日々の様子を発信中。
+        - list [ref=e187]:
+          - listitem [ref=e188]:
+            - paragraph [ref=e189]:
+              - img "いろどりの日々の様子" [ref=e190]
+            - paragraph [ref=e191]:
+              - link "・ 日々の様子" [ref=e193] [cursor=pointer]:
+                - /url: "#"
+              - generic [ref=e194]: 2026.6.3
+            - link "ご自宅でのリハビリ風景 看護師・PT・OTが連携し、その人らしい暮らしを支える日々の取り組みをご紹介します。" [ref=e196] [cursor=pointer]:
+              - /url: "#"
+              - heading "ご自宅でのリハビリ風景" [level=3] [ref=e197]
+              - paragraph [ref=e198]: 看護師・PT・OTが連携し、その人らしい暮らしを支える日々の取り組みをご紹介します。
+          - listitem [ref=e199]:
+            - paragraph [ref=e200]:
+              - img "いろどりの日々の様子" [ref=e201]
+            - paragraph [ref=e202]:
+              - link "・ 採用情報" [ref=e204] [cursor=pointer]:
+                - /url: "#"
+              - generic [ref=e205]: 2026.5.27
+            - link "スタッフを募集しています いろどりでは、訪問看護とリハビリを一緒に支える仲間を募集しています。" [ref=e207] [cursor=pointer]:
+              - /url: "#"
+              - heading "スタッフを募集しています" [level=3] [ref=e208]
+              - paragraph [ref=e209]: いろどりでは、訪問看護とリハビリを一緒に支える仲間を募集しています。
+          - listitem [ref=e210]:
+            - paragraph [ref=e211]:
+              - img "いろどりからのお知らせ" [ref=e212]
+            - paragraph [ref=e213]:
+              - link "・ お知らせ" [ref=e215] [cursor=pointer]:
+                - /url: "#"
+              - generic [ref=e216]: 2026.5.25
+            - link "公式LINEからご相談できます 訪問看護のご相談や採用へのご応募は、公式LINEからお気軽にお問い合わせください。" [ref=e218] [cursor=pointer]:
+              - /url: "#"
+              - heading "公式LINEからご相談できます" [level=3] [ref=e219]
+              - paragraph [ref=e220]: 訪問看護のご相談や採用へのご応募は、公式LINEからお気軽にお問い合わせください。
+        - paragraph [ref=e221]:
+          - link "一覧へ" [ref=e222] [cursor=pointer]:
+            - /url: "#"
+    - contentinfo [ref=e223]:
+      - generic [ref=e224]:
+        - generic [ref=e225]:
+          - generic [ref=e226]:
+            - heading "CONTACT" [level=2] [ref=e227]
+            - paragraph [ref=e228]: ご相談・ご応募は公式LINEから
+          - generic [ref=e229]:
+            - paragraph [ref=e230]
+            - generic [ref=e232]:
+              - heading "お電話でのご相談" [level=3] [ref=e233]
+              - paragraph [ref=e234]:
+                - link "0940-51-5515" [ref=e235] [cursor=pointer]:
+                  - /url: tel:0940515515
+              - paragraph [ref=e236]: "[受付] 9:00 - 18:00"
+          - generic [ref=e237]:
+            - paragraph [ref=e238]
+            - generic [ref=e240]:
+              - heading "公式LINEでのご相談" [level=3] [ref=e241]
+              - paragraph [ref=e242]:
+                - link "公式LINEへ" [ref=e243] [cursor=pointer]:
+                  - /url: "#"
+                  - generic [ref=e245]: 公式LINEへ
+        - generic [ref=e246]:
+          - paragraph [ref=e247]:
+            - link "公式LINEで相談 いろどり公式LINE ご相談はこちら" [ref=e248] [cursor=pointer]:
+              - /url: "#"
+              - text: 公式LINEで相談
+              - img "いろどり公式LINE ご相談はこちら" [ref=e250]
+          - paragraph [ref=e251]:
+            - link "いろどり採用 いろどり採用 スタッフ募集についてはこちら" [ref=e252] [cursor=pointer]:
+              - /url: "#"
+              - text: いろどり採用
+              - img "いろどり採用 スタッフ募集についてはこちら" [ref=e254]
+      - generic [ref=e256]:
+        - generic [ref=e257]:
+          - heading "ACCESS" [level=2] [ref=e258]
+          - paragraph [ref=e259]: 会社概要
+        - list [ref=e260]:
+          - listitem [ref=e261]:
+            - paragraph [ref=e262]:
+              - img "訪問看護ステーションいろどりの外観イメージ" [ref=e263]
+            - heading "訪問看護ステーション いろどり" [level=3] [ref=e264]
+            - paragraph [ref=e265]:
+              - generic [ref=e266]: 看護
+              - generic [ref=e267]: リハビリテーション
+              - generic [ref=e268]: こころのケア
+              - generic [ref=e269]: 在宅支援
+            - paragraph [ref=e270]:
+              - text: 〒811-4183 福岡県宗像市土穴3-2-37 1F
+              - link "[Google Mapはこちら]" [ref=e271] [cursor=pointer]:
+                - /url: "#"
+              - text: "[受付] 9:00 - 18:00 [TEL] 0940-51-5515"
+          - listitem [ref=e272]:
+            - paragraph [ref=e273]:
+              - img "いろどり対応エリアのイメージ" [ref=e274]
+            - heading "対応エリア" [level=3] [ref=e275]
+            - paragraph [ref=e276]:
+              - generic [ref=e277]: 宗像市
+              - generic [ref=e278]: 福津市
+              - generic [ref=e279]: 遠賀郡(一部)
+            - paragraph [ref=e280]:
+              - text: 宗像市・福津市・遠賀郡(一部)を中心に、看護師・PT・OTがご自宅へ訪問します。
+              - text: 対応可否はお住まいの地域やケア内容により異なります。
+              - text: ご相談は公式LINEまたはお電話でお問い合わせください。
+        - generic [ref=e281]:
+          - heading "訪問看護ステーション いろどり" [level=2] [ref=e282]:
+            - link "訪問看護ステーション いろどり" [ref=e283] [cursor=pointer]:
+              - /url: /
+              - generic [ref=e284]: いろどり
+              - generic [ref=e285]: 訪問看護ステーション
+          - list [ref=e286]:
+            - listitem [ref=e287]:
+              - link "Instagram" [ref=e288] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e289]:
+              - link "YouTube" [ref=e290] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e291]:
+              - link "Facebook" [ref=e292] [cursor=pointer]:
+                - /url: "#"
+            - listitem [ref=e293]:
+              - link "X" [ref=e294] [cursor=pointer]:
+                - /url: "#"
+        - navigation [ref=e295]:
+          - generic [ref=e296]:
+            - list [ref=e297]:
+              - listitem [ref=e298]:
+                - link "・私たちについて" [ref=e299] [cursor=pointer]:
+                  - /url: /#message
+              - listitem [ref=e300]:
+                - link "・サービス" [ref=e301] [cursor=pointer]:
+                  - /url: /#service
+            - list [ref=e302]:
+              - listitem [ref=e303]:
+                - link "・採用情報" [ref=e304] [cursor=pointer]:
+                  - /url: /#staff
+              - listitem [ref=e305]:
+                - link "・会社概要" [ref=e306] [cursor=pointer]:
+                  - /url: /#footer
+            - list [ref=e307]:
+              - listitem [ref=e308]:
+                - link "・お知らせ" [ref=e309] [cursor=pointer]:
+                  - /url: /#journal
+              - listitem [ref=e310]:
+                - link "・公式LINE" [ref=e311] [cursor=pointer]:
+                  - /url: "#"
+          - paragraph [ref=e312]: © 2026 いろどり（イロドリグループ）
+    - paragraph [ref=e313]:
+      - link "いろどり採用 ／ 公式LINEで応募 いろどり採用 公式LINEで応募" [ref=e314] [cursor=pointer]:
+        - /url: "#"
+        - text: いろどり採用 ／ 公式LINEで応募
+        - img "いろどり採用 公式LINEで応募" [ref=e316]
+  - button "Open Next.js Dev Tools" [ref=e322] [cursor=pointer]:
+    - img [ref=e323]
+  - alert [ref=e326]

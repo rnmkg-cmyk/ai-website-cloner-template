@@ -1,0 +1,326 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - heading "熊本市の訪問看護・リハビリ・介護ステーション｜UMICAHI（ウミカヒ）" [level=1] [ref=e6]:
+        - link "熊本市の訪問看護・リハビリ・介護ステーション｜UMICAHI（ウミカヒ）" [ref=e7] [cursor=pointer]:
+          - /url: /
+      - generic [ref=e8]:
+        - navigation [ref=e9]:
+          - list [ref=e10]:
+            - listitem [ref=e11]:
+              - link "About" [ref=e12] [cursor=pointer]:
+                - /url: /about/
+                - img [ref=e14]
+                - generic [ref=e16]: About
+            - listitem [ref=e17]:
+              - link "Service" [ref=e18] [cursor=pointer]:
+                - /url: /service/
+                - img [ref=e20]
+                - generic [ref=e22]: Service
+            - listitem [ref=e23]:
+              - link "Episode" [ref=e24] [cursor=pointer]:
+                - /url: /episode/
+                - img [ref=e26]
+                - generic [ref=e28]: Episode
+            - listitem [ref=e29]:
+              - link "Staff" [ref=e30] [cursor=pointer]:
+                - /url: /staff/
+                - img [ref=e32]
+                - generic [ref=e34]: Staff
+            - listitem [ref=e35]:
+              - link "Blog" [ref=e36] [cursor=pointer]:
+                - /url: /journal/
+                - img [ref=e38]
+                - generic [ref=e40]: Blog
+        - paragraph [ref=e41]:
+          - link "お問い合わせ" [ref=e42] [cursor=pointer]:
+            - /url: /about/#contact
+    - generic [ref=e43]:
+      - heading "熊本市の訪問看護・リハビリ・介護ステーション｜UMICAHI（ウミカヒ）" [level=1] [ref=e44]:
+        - link "熊本市の訪問看護・リハビリ・介護ステーション｜UMICAHI（ウミカヒ）" [ref=e45] [cursor=pointer]:
+          - /url: /
+      - generic [ref=e46]:
+        - navigation [ref=e47]:
+          - list [ref=e48]:
+            - listitem [ref=e49]:
+              - link [ref=e50] [cursor=pointer]:
+                - /url: /about/
+                - img [ref=e52]
+            - listitem [ref=e54]:
+              - link [ref=e55] [cursor=pointer]:
+                - /url: /service/
+                - img [ref=e57]
+            - listitem [ref=e59]:
+              - link [ref=e60] [cursor=pointer]:
+                - /url: /episode/
+                - img [ref=e62]
+            - listitem [ref=e64]:
+              - link [ref=e65] [cursor=pointer]:
+                - /url: /staff/
+                - img [ref=e67]
+            - listitem [ref=e69]:
+              - link [ref=e70] [cursor=pointer]:
+                - /url: /journal/
+                - img [ref=e72]
+        - paragraph [ref=e74]:
+          - link "お問い合わせ" [ref=e75] [cursor=pointer]:
+            - /url: /about/#contact
+  - generic [ref=e76]:
+    - generic [ref=e79]:
+      - img [ref=e82]
+      - img [ref=e85]
+      - img [ref=e88]
+    - paragraph [ref=e89]:
+      - img "一対一のおつきあい。それが、すべてのはじまり。" [ref=e91]
+  - main [ref=e92]:
+    - generic:
+      - heading "大切なお知らせ" [level=2] [ref=e93]:
+        - generic [ref=e94]: 大切なお知らせ
+      - generic:
+        - list
+      - paragraph [ref=e95]:
+        - img [ref=e96]
+    - generic [ref=e99]:
+      - generic [ref=e100]:
+        - heading "一対一で、人生と向き合いたい。" [level=2] [ref=e101]:
+          - img "一対一で、人生と向き合いたい。" [ref=e102]
+        - generic [ref=e103]:
+          - paragraph [ref=e104]:
+            - text: いくつになっても、いつまでも。
+            - text: その人“らしさ”って、とても素敵なこと。
+            - text: その人”らしさ”をいちばんに考え、その人の人生に向き合うように医療介護サービスに取り組んでいるUMICAHIです。
+            - text: ウミカヒ、と読みます。
+          - paragraph [ref=e105]:
+            - text: なおしたい、改善したい、より良い暮らしをおくりたい。
+            - text: その先にある小さな喜びや、目標のようなものを一緒に見つめながらご自宅で医療介護のサービスをご提供します。
+          - paragraph [ref=e106]: わたしたちは、一対一の、人と人とのおつきあいを大切に育んでいきたいのです。
+          - paragraph [ref=e107]:
+            - link "UMICAHIについて" [ref=e108] [cursor=pointer]:
+              - /url: /about/
+              - generic [ref=e110]: UMICAHIについて
+      - generic [ref=e111]:
+        - paragraph [ref=e112]:
+          - img [ref=e113]
+        - paragraph [ref=e114]:
+          - img [ref=e115]
+    - generic [ref=e116]:
+      - paragraph [ref=e117]:
+        - img [ref=e118]
+      - generic [ref=e120]:
+        - heading "UMICAHIの医療介護サービス" [level=2] [ref=e121]:
+          - img "UMICAHIの医療介護サービス" [ref=e123]
+        - paragraph [ref=e124]: 医師やケアマネジャー、相談支援専門員などと連携をとりながら、ご本人、ご家族の不安を少しでも取り除き、安心してご自宅で看護、リハビリ、介護を受けられるようサポートします。看護師、理学療法士、作業療法士、介護福祉士が在籍しているので、幅広いニーズに応じた、最適なサービスをご提供します。
+        - paragraph [ref=e125]:
+          - link "サービスの詳細へ" [ref=e126] [cursor=pointer]:
+            - /url: /service/
+            - generic [ref=e128]: サービスの詳細へ
+    - generic [ref=e129]:
+      - generic [ref=e130]:
+        - heading "UMICAHI EPISODE" [level=2] [ref=e131]:
+          - img "UMICAHI EPISODE" [ref=e133]
+        - paragraph [ref=e134]: 「○○したい」「○○に行きたい」「○○を見たい」。そのような、ちょっと先にある目標は、看護やリハビリ、介護を受けるうえでモチベーションにつながり、在宅生活でとても大切なことと考えます。わたしたちが出会った、ちょっとした奇跡のようなエピソードをご紹介します。
+      - generic [ref=e136]:
+        - paragraph [ref=e137]:
+          - link "UMICAHI RPISODE001 結婚式でのはじめての笑顔。" [ref=e138] [cursor=pointer]:
+            - /url: /episode/#episode01
+            - img "UMICAHI RPISODE001 結婚式でのはじめての笑顔。" [ref=e140]
+        - paragraph [ref=e141]:
+          - link "UMICAHI RPISODE002 みんなで、カラオケ大会。" [ref=e142] [cursor=pointer]:
+            - /url: /episode/#episode02
+            - img "UMICAHI RPISODE002 みんなで、カラオケ大会。" [ref=e144]
+        - paragraph [ref=e145]:
+          - link "UMICAHI RPISODE003 家族ぐるみの、釣りドライブ。" [ref=e146] [cursor=pointer]:
+            - /url: /episode/#episode03
+            - img "UMICAHI RPISODE003 家族ぐるみの、釣りドライブ。" [ref=e148]
+        - paragraph [ref=e149]:
+          - link "UMICAHI RPISODE001 結婚式でのはじめての笑顔。" [ref=e150] [cursor=pointer]:
+            - /url: /episode/#episode01
+            - img "UMICAHI RPISODE001 結婚式でのはじめての笑顔。" [ref=e152]
+        - paragraph [ref=e153]:
+          - link "UMICAHI RPISODE002 みんなで、カラオケ大会。" [ref=e154] [cursor=pointer]:
+            - /url: /episode/#episode02
+            - img "UMICAHI RPISODE002 みんなで、カラオケ大会。" [ref=e156]
+        - paragraph [ref=e157]:
+          - link "UMICAHI RPISODE003 家族ぐるみの、釣りドライブ。" [ref=e158] [cursor=pointer]:
+            - /url: /episode/#episode03
+            - img "UMICAHI RPISODE003 家族ぐるみの、釣りドライブ。" [ref=e160]
+    - generic [ref=e162]:
+      - paragraph [ref=e163]:
+        - img [ref=e165]
+      - generic [ref=e166]:
+        - heading "UMICAHIのスタッフ" [level=2] [ref=e167]:
+          - img "UMICAHIのスタッフ" [ref=e168]
+        - paragraph [ref=e169]: UMICAHI STAFF
+      - generic [ref=e170]:
+        - paragraph [ref=e171]:
+          - text: UMICAHIの財産であり、その人”らしさ”が輝いている
+          - text: 看護、リハビリ、介護の専門家たちをご紹介します。
+        - paragraph [ref=e172]:
+          - link "スタッフ紹介ページへ" [ref=e173] [cursor=pointer]:
+            - /url: /staff/
+            - generic [ref=e175]: スタッフ紹介ページへ
+    - generic [ref=e177]:
+      - generic [ref=e178]:
+        - heading "UMICAHI JOURNAL" [level=2] [ref=e179]:
+          - img "UMICAHI JOURNAL" [ref=e180]
+        - paragraph [ref=e181]: ウミカヒの最新情報をお知らせ
+      - list [ref=e183]:
+        - listitem [ref=e184]:
+          - paragraph [ref=e185]:
+            - img [ref=e186]
+          - paragraph [ref=e187]:
+            - link "・ スタッフのツブヤキ" [ref=e189] [cursor=pointer]:
+              - /url: https://umicahi.com/journal/category/blog
+            - generic [ref=e190]: 2026.6.3
+          - link "心の洗われた今日この頃🫧‪ こんにちは！✨ UMICAHI 訪問看護リハビリステーション理学療法士の金丸です☺ 6月に…" [ref=e192] [cursor=pointer]:
+            - /url: https://umicahi.com/journal/2973
+            - heading "心の洗われた今日この頃🫧‪" [level=3] [ref=e193]
+            - paragraph [ref=e194]: こんにちは！✨ UMICAHI 訪問看護リハビリステーション理学療法士の金丸です☺ 6月に…
+        - listitem [ref=e195]:
+          - paragraph [ref=e196]:
+            - img [ref=e197]
+          - paragraph [ref=e198]:
+            - link "・ スタッフのツブヤキ" [ref=e200] [cursor=pointer]:
+              - /url: https://umicahi.com/journal/category/blog
+            - generic [ref=e201]: 2026.5.27
+          - link "嬉しい報告 こんにちは！ UMICAHI 訪問看護リハビリステーションの看護師 長田です😊 春～初…" [ref=e203] [cursor=pointer]:
+            - /url: https://umicahi.com/journal/2962
+            - heading "嬉しい報告" [level=3] [ref=e204]
+            - paragraph [ref=e205]: こんにちは！ UMICAHI 訪問看護リハビリステーションの看護師 長田です😊 春～初…
+        - listitem [ref=e206]:
+          - paragraph [ref=e207]:
+            - img [ref=e208]
+          - paragraph [ref=e209]:
+            - link "・ 情報公開" [ref=e211] [cursor=pointer]:
+              - /url: https://umicahi.com/journal/category/information_disclosure
+            - generic [ref=e212]: 2026.5.25
+          - link "医療DX推進体制整備に関する掲示事項 当社では、質の高い訪問看護サービスを提供するため、医療DXを活用した体制整備を行っております。 医…" [ref=e214] [cursor=pointer]:
+            - /url: https://umicahi.com/journal/2959
+            - heading "医療DX推進体制整備に関する掲示事項" [level=3] [ref=e215]
+            - paragraph [ref=e216]: 当社では、質の高い訪問看護サービスを提供するため、医療DXを活用した体制整備を行っております。 医…
+      - paragraph [ref=e217]:
+        - link "一覧ページへ" [ref=e218] [cursor=pointer]:
+          - /url: /journal/
+          - img "一覧ページへ" [ref=e219]
+  - contentinfo [ref=e220]:
+    - generic [ref=e221]:
+      - generic [ref=e222]:
+        - generic [ref=e223]:
+          - heading "CONTACT" [level=2] [ref=e224]:
+            - img "CONTACT" [ref=e225]
+          - paragraph [ref=e226]: UMICAHIへのお問い合わせはこちら
+        - generic [ref=e227]:
+          - paragraph [ref=e228]
+          - generic [ref=e230]:
+            - heading "お電話でのお問い合わせ" [level=3] [ref=e231]:
+              - img "お電話でのお問い合わせ" [ref=e232]
+            - paragraph [ref=e233]:
+              - link "096-285-3664" [ref=e234] [cursor=pointer]:
+                - /url: tel:096-285-3664
+            - paragraph [ref=e235]: "[営業時間] 9:00 - 18:00（土日定休）"
+        - generic [ref=e236]:
+          - paragraph [ref=e237]
+          - generic [ref=e239]:
+            - heading "メールでのお問い合わせ" [level=3] [ref=e240]:
+              - img "メールでのお問い合わせ" [ref=e241]
+            - paragraph [ref=e242]:
+              - link "メールフォームへ" [ref=e243] [cursor=pointer]:
+                - /url: /about/#contact
+                - generic [ref=e245]: メールフォームへ
+      - generic [ref=e246]:
+        - paragraph [ref=e247]:
+          - link "付き添い同行サービス サービス詳細はこちら" [ref=e248] [cursor=pointer]:
+            - /url: https://www.umicahi-attend.com/
+            - img "付き添い同行サービス サービス詳細はこちら" [ref=e250]
+        - paragraph [ref=e251]:
+          - link "UMICAHI RECRUIT スタッフ募集についてはこちら" [ref=e252] [cursor=pointer]:
+            - /url: https://www.umicahi-recruit.com/
+            - img "UMICAHI RECRUIT スタッフ募集についてはこちら" [ref=e254]
+    - generic [ref=e256]:
+      - generic [ref=e257]:
+        - heading "ACCESS" [level=2] [ref=e258]:
+          - img "ACCESS" [ref=e259]
+        - paragraph [ref=e260]: 施設情報
+      - list [ref=e261]:
+        - listitem [ref=e262]:
+          - paragraph [ref=e263]:
+            - img [ref=e264]
+          - heading "UMICAHI訪問看護リハビリステーション UMICAHI訪問介護ステーション" [level=3] [ref=e265]:
+            - img "UMICAHI訪問看護リハビリステーション UMICAHI訪問介護ステーション" [ref=e267]
+          - paragraph [ref=e268]:
+            - generic [ref=e269]: 看護
+            - generic [ref=e270]: リハビリテーション
+            - generic [ref=e271]: 介護
+            - generic [ref=e272]: ケアプラン
+          - paragraph [ref=e273]:
+            - text: 〒862-0933 熊本県熊本市東区小峯2丁目1-8 レジデンス小峯 102号
+            - link "[Google Mapはこちら]" [ref=e274] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/U7gHASb1peDtv6P77
+            - text: "[営業時間] 9:00 - 18:00（土日定休） [TEL] 096-285-3664"
+        - listitem [ref=e275]:
+          - paragraph [ref=e276]:
+            - img [ref=e277]
+          - heading "UMICAHI訪問看護リハビリステーション西熊本" [level=3] [ref=e278]:
+            - img "UMICAHI訪問看護リハビリステーション西熊本" [ref=e280]
+          - paragraph [ref=e281]:
+            - generic [ref=e282]: 看護
+            - generic [ref=e283]: リハビリテーション
+            - generic [ref=e284]: 介護
+          - paragraph [ref=e285]:
+            - text: 〒861-4137 熊本県熊本市南区野口3丁目18−46 3F
+            - link "[Google Mapはこちら]" [ref=e286] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/5kp9ufbjgnD53yXj6
+            - text: "[営業時間] 9:00 - 18:00（土日定休） [TEL] 096-245-6705"
+      - generic [ref=e287]:
+        - heading "熊本市の訪問看護・リハビリ・介護ステーション｜UMICAHI（ウミカヒ）" [level=2] [ref=e288]:
+          - link "熊本市の訪問看護・リハビリ・介護ステーション｜UMICAHI（ウミカヒ）" [ref=e289] [cursor=pointer]:
+            - /url: /
+            - img "熊本市の訪問看護・リハビリ・介護ステーション｜UMICAHI（ウミカヒ）" [ref=e290]
+        - list [ref=e291]:
+          - listitem [ref=e292]:
+            - link "facebook" [ref=e293] [cursor=pointer]:
+              - /url: https://www.facebook.com/Umicahi%E8%A8%AA%E5%95%8F%E7%9C%8B%E8%AD%B7%E3%83%AA%E3%83%8F%E3%83%93%E3%83%AA%E3%82%B9%E3%83%86%E3%83%BC%E3%82%B7%E3%83%A7%E3%83%B3-100581085438429
+          - listitem [ref=e294]:
+            - link "Twitter" [ref=e295] [cursor=pointer]:
+              - /url: https://twitter.com/umicahi
+          - listitem [ref=e296]:
+            - link "Youtube" [ref=e297] [cursor=pointer]:
+              - /url: https://www.youtube.com/channel/UCP81I8OVhGj_Po08dc5QOXQ
+          - listitem [ref=e298]:
+            - link "Instagram" [ref=e299] [cursor=pointer]:
+              - /url: https://www.instagram.com/umicahi/
+          - listitem [ref=e300]:
+            - link "Tiktok" [ref=e301] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@umicahi
+      - navigation [ref=e302]:
+        - generic [ref=e303]:
+          - list [ref=e304]:
+            - listitem [ref=e305]:
+              - link "・UMICAHIについて" [ref=e306] [cursor=pointer]:
+                - /url: /about/
+            - listitem [ref=e307]:
+              - link "・サービス紹介" [ref=e308] [cursor=pointer]:
+                - /url: /service/
+          - list [ref=e309]:
+            - listitem [ref=e310]:
+              - link "・UMICAHI EPISODE" [ref=e311] [cursor=pointer]:
+                - /url: /episode/
+            - listitem [ref=e312]:
+              - link "・スタッフ紹介" [ref=e313] [cursor=pointer]:
+                - /url: /staff/
+          - list [ref=e314]:
+            - listitem [ref=e315]:
+              - link "・UMICAHI JOURNAL" [ref=e316] [cursor=pointer]:
+                - /url: /_journal/
+            - listitem [ref=e317]:
+              - link "・お問い合わせ" [ref=e318] [cursor=pointer]:
+                - /url: /about/#contact
+          - list [ref=e319]:
+            - listitem [ref=e320]:
+              - link "・情報公開" [ref=e321] [cursor=pointer]:
+                - /url: https://umicahi.com/journal/category/information_disclosure
+        - paragraph [ref=e322]: © 2026 UMICAHI Inc.
+  - paragraph [ref=e323]:
+    - link "UMICAHI RECRUIT スタッフ募集についてはこちら" [ref=e324] [cursor=pointer]:
+      - /url: https://www.umicahi-recruit.com/
+      - img "UMICAHI RECRUIT スタッフ募集についてはこちら" [ref=e326]

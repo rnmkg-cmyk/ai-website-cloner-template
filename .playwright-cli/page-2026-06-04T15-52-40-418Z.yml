@@ -1,0 +1,221 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "訪問看護ステーション いろどり" [ref=e4] [cursor=pointer]:
+        - /url: "#"
+        - generic [ref=e5]: い
+        - generic [ref=e6]: ろ
+        - generic [ref=e7]: ど
+        - generic [ref=e8]: り
+        - generic [ref=e9]: 訪問看護ステーション
+      - navigation [ref=e10]:
+        - link "私たちについて" [ref=e11] [cursor=pointer]:
+          - /url: "#philosophy"
+        - link "サービス" [ref=e12] [cursor=pointer]:
+          - /url: "#service"
+        - link "採用情報" [ref=e13] [cursor=pointer]:
+          - /url: "#recruit"
+        - link "会社概要" [ref=e14] [cursor=pointer]:
+          - /url: "#about"
+      - generic [ref=e15]:
+        - link "採用情報を見る" [ref=e16] [cursor=pointer]:
+          - /url: "#recruit"
+        - link "公式LINEに登録" [ref=e17] [cursor=pointer]:
+          - /url: "#"
+          - img [ref=e18]
+          - text: 公式LINEに登録
+  - generic [ref=e22]:
+    - generic [ref=e23]:
+      - generic [ref=e24]: Houmon Kango Station IRODORI
+      - heading "あなたの人生に、 彩りを。" [level=1] [ref=e25]:
+        - text: あなたの人生に、
+        - text: 彩りを。
+      - paragraph [ref=e26]:
+        - text: らしく生きるを支える、情熱と愛のある訪問看護。
+        - text: 福岡県宗像市から、おうちでの「その人らしい暮らし」に寄り添います。
+      - generic [ref=e27]:
+        - link "採用情報を見る" [ref=e28] [cursor=pointer]:
+          - /url: "#recruit"
+        - link "公式LINEに登録" [ref=e29] [cursor=pointer]:
+          - /url: "#"
+          - img [ref=e30]
+          - text: 公式LINEに登録
+    - generic [ref=e35]: 写真プレースホルダ：訪問風景・笑顔のスタッフ
+  - generic [ref=e42]:
+    - paragraph [ref=e44]:
+      - text: 情熱と愛の
+      - text: ある訪問看護
+    - generic [ref=e45]:
+      - generic [ref=e46]: Our Philosophy ／ いろどりの想い
+      - paragraph [ref=e47]: 「あなたの人生に彩りを。らしく生きるを支える」
+      - paragraph [ref=e48]: 病気や障がいがあっても、住み慣れたおうちで、その人らしく過ごせるように。わたしたちは、利用者さん一人ひとりの「こうありたい」に寄り添い、暮らしに小さな彩りを添えていく訪問看護を大切にしています。
+      - paragraph [ref=e49]: 精神疾患・発達障がい・脳血管障がい・神経難病など、幅広い年齢層・症状の方へ。情熱と愛をもって、ご本人とご家族の毎日を支えます。
+  - generic [ref=e51]:
+    - generic [ref=e52]:
+      - generic [ref=e53]: Our Service
+      - heading "おうちで受けられる、 看護とリハビリ。" [level=2] [ref=e54]:
+        - text: おうちで受けられる、
+        - text: 看護とリハビリ。
+      - paragraph [ref=e55]: 看護師・理学療法士（PT）・作業療法士（OT）が連携し、医療的ケアから日常動作のリハビリまで、ご自宅で総合的に支えます。
+    - generic [ref=e56]:
+      - generic [ref=e57]:
+        - img [ref=e59]
+        - heading "訪問看護" [level=3] [ref=e61]
+        - paragraph [ref=e62]: 健康状態の観察、服薬管理、医療的ケア、療養上のお世話。安心して在宅療養を続けられるよう支えます。
+      - generic [ref=e63]:
+        - img [ref=e65]
+        - heading "リハビリ（PT/OT）" [level=3] [ref=e68]
+        - paragraph [ref=e69]: 理学療法士・作業療法士による機能訓練や生活動作の練習。「できる」を増やし、暮らしの自立を後押しします。
+      - generic [ref=e70]:
+        - img [ref=e72]
+        - heading "こころのケア" [level=3] [ref=e75]
+        - paragraph [ref=e76]: 精神疾患・発達障がいのある方の在宅生活を支援。生活リズムや通院、ご本人とご家族の不安に寄り添います。
+      - generic [ref=e77]:
+        - img [ref=e79]
+        - heading "幅広い対応" [level=3] [ref=e81]
+        - paragraph [ref=e82]: 脳血管障がい・神経難病など、幅広い年齢・症状に対応。お一人おひとりに合わせたケアを組み立てます。
+    - generic [ref=e83]:
+      - paragraph [ref=e84]: 対象となる症状・年齢層は幅広く対応しています。
+      - generic [ref=e85]:
+        - generic [ref=e86]: 精神疾患
+        - generic [ref=e87]: 発達障がい
+        - generic [ref=e88]: 脳血管障がい
+        - generic [ref=e89]: 神経難病
+        - generic [ref=e90]: 幅広い年齢層
+  - generic [ref=e92]:
+    - generic [ref=e93]:
+      - generic [ref=e94]: Recruit ／ 採用情報
+      - heading "いろどりで、働く。" [level=2] [ref=e95]
+      - paragraph [ref=e96]: 「その人らしさ」を支える仕事を、あたたかいチームで。20〜30代の若手も活躍中。あなたの「やってみたい」を、いろどりは歓迎します。
+      - generic [ref=e97]:
+        - generic [ref=e98]: 看護師
+        - generic [ref=e99]: 理学療法士（PT）
+        - generic [ref=e100]: 作業療法士（OT）
+        - generic [ref=e101]: 若手歓迎
+      - generic [ref=e102]:
+        - link "採用情報を見る" [ref=e103] [cursor=pointer]:
+          - /url: "#"
+        - link "公式LINEで応募" [ref=e104] [cursor=pointer]:
+          - /url: "#"
+          - img [ref=e105]
+          - text: 公式LINEで応募
+    - generic [ref=e108]:
+      - generic [ref=e109]: 写真プレースホルダ
+      - generic [ref=e110]: 実スタッフ集合写真 ／ 笑顔のチーム
+  - generic [ref=e112]:
+    - generic [ref=e113]:
+      - generic [ref=e114]:
+        - generic [ref=e115]: Instagram
+        - heading "日々の様子は、Instagramで。" [level=2] [ref=e116]
+      - link "Instagramをフォロー" [ref=e117] [cursor=pointer]:
+        - /url: "#"
+        - img [ref=e118]
+        - text: Instagramをフォロー
+    - generic [ref=e122]:
+      - generic [ref=e124]: Instagram投稿
+      - generic [ref=e126]: スタッフの日常
+      - generic [ref=e128]: 訪問の様子
+      - generic [ref=e130]: 季節のひとコマ
+      - generic [ref=e132]: 研修・チーム
+      - generic [ref=e134]: Instagram投稿
+    - link "@irodori の最新投稿を見る" [ref=e136] [cursor=pointer]:
+      - /url: "#"
+      - img [ref=e137]
+      - text: "@irodori の最新投稿を見る"
+  - generic [ref=e142]:
+    - generic [ref=e143]:
+      - generic [ref=e144]: Company ／ 会社概要
+      - heading "事業所のご案内" [level=2] [ref=e145]
+    - generic [ref=e146]:
+      - generic [ref=e147]:
+        - heading "事業所情報" [level=3] [ref=e148]: 事業所情報
+        - generic [ref=e150]:
+          - term [ref=e151]: 事業所名
+          - definition [ref=e152]: 訪問看護ステーション いろどり
+          - term [ref=e153]: 運営
+          - definition [ref=e154]: イロドリグループ
+          - term [ref=e155]: 所在地
+          - definition [ref=e156]:
+            - text: 〒811-4183
+            - text: 福岡県宗像市土穴3-2-37 1F
+          - term [ref=e157]: TEL
+          - definition [ref=e158]:
+            - link "0940-51-5515" [ref=e159] [cursor=pointer]:
+              - /url: tel:0940515515
+          - term [ref=e160]: Email
+          - definition [ref=e161]:
+            - link "mnkt.irodori55@gmail.com" [ref=e162] [cursor=pointer]:
+              - /url: mailto:mnkt.irodori55@gmail.com
+        - generic [ref=e163]:
+          - strong [ref=e164]: 取得加算：
+          - text: （6/11 で内容受領予定 ／ プレースホルダ）
+      - generic [ref=e165]:
+        - heading "対応エリア" [level=3] [ref=e166]: 対応エリア
+        - generic [ref=e168]:
+          - text: 地図プレースホルダ
+          - text: （宗像・福津・遠賀エリア）
+        - generic [ref=e169]:
+          - generic [ref=e170]: 宗像市
+          - generic [ref=e171]: 福津市
+          - generic [ref=e172]: 遠賀郡（一部）
+        - paragraph [ref=e173]: 上記エリアを中心に訪問しています。エリア外のご相談もお気軽に公式LINEまで。
+  - contentinfo [ref=e174]:
+    - generic [ref=e175]:
+      - generic [ref=e176]:
+        - generic [ref=e177]:
+          - generic [ref=e178]: ご相談・ご応募は、公式LINEから。
+          - generic [ref=e179]: お問い合わせは公式LINEに一本化しています。お気軽にご登録ください。
+        - link "公式LINEに登録" [ref=e180] [cursor=pointer]:
+          - /url: "#"
+          - img [ref=e181]
+          - text: 公式LINEに登録
+      - generic [ref=e183]:
+        - generic [ref=e184]:
+          - generic [ref=e185]:
+            - generic [ref=e186]: い
+            - generic [ref=e187]: ろ
+            - generic [ref=e188]: ど
+            - generic [ref=e189]: り
+            - generic [ref=e190]: 訪問看護ステーション
+          - paragraph [ref=e191]: あなたの人生に彩りを。らしく生きるを支える、情熱と愛のある訪問看護。
+          - generic [ref=e192]:
+            - link "Instagram" [ref=e193] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e194]
+            - link "YouTube" [ref=e196] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e197]
+            - link "Facebook" [ref=e199] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e200]
+            - link "X" [ref=e202] [cursor=pointer]:
+              - /url: "#"
+              - img [ref=e203]
+        - generic [ref=e205]:
+          - heading "メニュー" [level=4] [ref=e206]
+          - list [ref=e207]:
+            - listitem [ref=e208]:
+              - link "私たちについて" [ref=e209] [cursor=pointer]:
+                - /url: "#philosophy"
+            - listitem [ref=e210]:
+              - link "サービス" [ref=e211] [cursor=pointer]:
+                - /url: "#service"
+            - listitem [ref=e212]:
+              - link "採用情報" [ref=e213] [cursor=pointer]:
+                - /url: "#recruit"
+            - listitem [ref=e214]:
+              - link "会社概要" [ref=e215] [cursor=pointer]:
+                - /url: "#about"
+        - generic [ref=e216]:
+          - heading "お問い合わせ" [level=4] [ref=e217]
+          - list [ref=e218]:
+            - listitem [ref=e219]:
+              - link "TEL：0940-51-5515" [ref=e220] [cursor=pointer]:
+                - /url: tel:0940515515
+            - listitem [ref=e221]:
+              - link "mnkt.irodori55@gmail.com" [ref=e222] [cursor=pointer]:
+                - /url: mailto:mnkt.irodori55@gmail.com
+            - listitem [ref=e223]: 福岡県宗像市土穴3-2-37 1F
+      - generic [ref=e224]:
+        - generic [ref=e225]: © 訪問看護ステーション いろどり（イロドリグループ）
+        - generic [ref=e226]: あなたの人生に彩りを。

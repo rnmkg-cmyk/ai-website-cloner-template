@@ -1,0 +1,210 @@
+@charset 'UTF-8';
+/* Slider */
+.slick-loading .slick-list
+{
+/*    background: #fff url('./ajax-loader.gif') center center no-repeat;*/
+}
+
+/* Icons */
+@font-face
+{
+    font-family: 'Noto Serif JP';
+    font-weight: normal;
+    font-style: normal;
+}
+/* Arrows */
+.slick-prev,
+.slick-next{
+    font-family: 'Noto Serif JP';
+    font-size: 12px;
+    line-height: 0;
+    position: absolute;
+    bottom: -30px;
+    display: block;
+    width:230px;
+    height:20px;
+    padding: 6px 0 0 0;
+    cursor: pointer;
+
+    color: #806b5c;
+    text-transform: uppercase;
+    border: none;
+    outline: none;
+    background-color: transparent;
+    background-image:url(../img/top/main_arw_left.png);
+    background-position: left 50%;
+    background-repeat: no-repeat;
+    background-size: 175px;
+    border-radius:2px;
+    z-index:10;
+    transition: all .2s;
+}
+.slick-prev:hover,
+.slick-prev:focus,
+.slick-next:hover,
+.slick-next:focus{
+    outline: none;
+    opacity:0.7;
+}
+.slick-prev:hover:before,
+.slick-prev:focus:before,
+.slick-next:hover:before,
+.slick-next:focus:before{
+    opacity: 1;
+}
+.slick-prev.slick-disabled:before,
+.slick-next.slick-disabled:before{
+    opacity: .25;
+}
+
+.slick-prev:before,
+.slick-next:before{
+    font-family: 'slick';
+    font-size: 20px;
+    line-height: 1;
+    right:0;
+
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    display: none;
+}
+
+.slick-prev{
+    text-align: right;
+    left:50%;
+    margin-left: -689px;
+}
+[dir='rtl'] .slick-prev{
+    left:-30px;
+    left: auto;
+}
+.slick-prev:before{
+    content: '←';
+}
+[dir='rtl'] .slick-prev:before{
+    content: '→';
+}
+
+.slick-next{
+    text-align: left;
+    right:50%;
+    margin-right: -689px;
+    background-image:url(../img/top/main_arw_right.png);
+    background-position: right 50%;
+}
+[dir='rtl'] .slick-next{
+    right: auto;
+    right:-10px;
+}
+.slick-next:before{
+    content: '→';
+}
+[dir='rtl'] .slick-next:before{
+    content: '←';
+}
+
+
+
+
+
+@media screen and (max-width: 1378px) {
+    .slick-prev{
+        left:3%;
+        margin-left: 0;
+    }
+    .slick-next{
+        text-align: left;
+        right:3%;
+        margin-right: 0;
+    }
+}
+
+
+/* Dots */
+.slick-dotted.slick-slider{
+}
+
+.slick-dots{
+    position: absolute;
+    bottom: 20px;
+    display: block;
+
+    width: 100%;
+    padding: 0;
+    margin: 0;
+
+    list-style: none;
+
+    text-align: center;
+}
+.slick-dots li{
+    position: relative;
+
+    display: inline-block;
+
+    width: 6px;
+    height: 6px;
+    margin: 0 4px;
+    padding: 0;
+
+    cursor: pointer;
+    overflow:hidden;
+    background:#fff;
+    border-radius: 50%;
+}
+
+.slick-dots li.slick-active{
+    background:#c07861;
+}
+
+.slick-dots li button{
+    font-size: 0;
+    line-height: 0;
+
+    display: block;
+
+    width: 10px;
+    height: 10px;
+    padding: 5px;
+
+    cursor: pointer;
+
+    color: transparent;
+    border: 0;
+    outline: none;
+    background: transparent;
+}
+.slick-dots li button:hover,
+.slick-dots li button:focus{
+    outline: none;
+    background:#a48218;
+}
+.slick-dots li button:hover:before,
+.slick-dots li button:focus:before{
+    opacity: 1;
+}
+.slick-dots li button:before{
+    font-family: 'slick';
+    font-size: 6px;
+    line-height: 10px;
+
+    position: absolute;
+    top: 0;
+    left: 0;
+
+    width: 20px;
+    height: 20px;
+
+    content: '•';
+    text-align: center;
+
+    opacity: .25;
+    color: black;
+
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+}
+.slick-dots li.slick-active button:before{
+    opacity: .75;
+    color: black;
+}

@@ -1,0 +1,428 @@
+[  612827ms] [ERROR] ./src/app/page.tsx:4:1
+Module not found: Can't resolve '@/components/umicahi-top'
+   2 |
+   3 | import { useEffect, useRef } from "react";
+>  4 | import {
+     | ^^^^^^^
+>  5 |   Episode,
+     | ^^^^^^^^^^
+>  6 |   FixedRecruitBnr,
+     | ^^^^^^^^^^^^^^^^^^
+>  7 |   Footer,
+     | ^^^^^^^^^
+>  8 |   Header,
+     | ^^^^^^^^^
+>  9 |   Journal,
+     | ^^^^^^^^^^
+> 10 |   LoadOverlay,
+     | ^^^^^^^^^^^^^^
+> 11 |   MainVisual,
+     | ^^^^^^^^^^^^^
+> 12 |   Message,
+     | ^^^^^^^^^^
+> 13 |   News,
+     | ^^^^^^^
+> 14 |   Service,
+     | ^^^^^^^^^^
+> 15 |   Staff,
+     | ^^^^^^^^
+> 16 | } from "@/components/umicahi-top";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  17 |
+  18 | export default function Home() {
+  19 |   const ran = useRef(false);
+
+Import map: aliased to relative './src/components/umicahi-top' inside of [project]/
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3200/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  612885ms] [ERROR] ./src/app/page.tsx:4:1
+Module not found: Can't resolve '@/components/umicahi-top'
+   2 |
+   3 | import { useEffect, useRef } from "react";
+>  4 | import {
+     | ^^^^^^^
+>  5 |   Episode,
+     | ^^^^^^^^^^
+>  6 |   FixedRecruitBnr,
+     | ^^^^^^^^^^^^^^^^^^
+>  7 |   Footer,
+     | ^^^^^^^^^
+>  8 |   Header,
+     | ^^^^^^^^^
+>  9 |   Journal,
+     | ^^^^^^^^^^
+> 10 |   LoadOverlay,
+     | ^^^^^^^^^^^^^^
+> 11 |   MainVisual,
+     | ^^^^^^^^^^^^^
+> 12 |   Message,
+     | ^^^^^^^^^^
+> 13 |   News,
+     | ^^^^^^^
+> 14 |   Service,
+     | ^^^^^^^^^^
+> 15 |   Staff,
+     | ^^^^^^^^
+> 16 | } from "@/components/umicahi-top";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  17 |
+  18 | export default function Home() {
+  19 |   const ran = useRef(false);
+
+Import map: aliased to relative './src/components/umicahi-top' inside of [project]/
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3200/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  613554ms] [ERROR] ./src/app/page.tsx:4:1
+Module not found: Can't resolve '@/components/umicahi-top'
+   2 |
+   3 | import { useEffect, useRef } from "react";
+>  4 | import {
+     | ^^^^^^^
+>  5 |   Episode,
+     | ^^^^^^^^^^
+>  6 |   FixedRecruitBnr,
+     | ^^^^^^^^^^^^^^^^^^
+>  7 |   Footer,
+     | ^^^^^^^^^
+>  8 |   Header,
+     | ^^^^^^^^^
+>  9 |   Journal,
+     | ^^^^^^^^^^
+> 10 |   LoadOverlay,
+     | ^^^^^^^^^^^^^^
+> 11 |   MainVisual,
+     | ^^^^^^^^^^^^^
+> 12 |   Message,
+     | ^^^^^^^^^^
+> 13 |   News,
+     | ^^^^^^^
+> 14 |   Service,
+     | ^^^^^^^^^^
+> 15 |   Staff,
+     | ^^^^^^^^
+> 16 | } from "@/components/umicahi-top";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  17 |
+  18 | export default function Home() {
+  19 |   const ran = useRef(false);
+
+Import map: aliased to relative './src/components/umicahi-top' inside of [project]/
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3200/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  613650ms] [ERROR] ./src/app/page.tsx:4:1
+Module not found: Can't resolve '@/components/umicahi-top'
+   2 |
+   3 | import { useEffect, useRef } from "react";
+>  4 | import {
+     | ^^^^^^^
+>  5 |   Episode,
+     | ^^^^^^^^^^
+>  6 |   FixedRecruitBnr,
+     | ^^^^^^^^^^^^^^^^^^
+>  7 |   Footer,
+     | ^^^^^^^^^
+>  8 |   Header,
+     | ^^^^^^^^^
+>  9 |   Journal,
+     | ^^^^^^^^^^
+> 10 |   LoadOverlay,
+     | ^^^^^^^^^^^^^^
+> 11 |   MainVisual,
+     | ^^^^^^^^^^^^^
+> 12 |   Message,
+     | ^^^^^^^^^^
+> 13 |   News,
+     | ^^^^^^^
+> 14 |   Service,
+     | ^^^^^^^^^^
+> 15 |   Staff,
+     | ^^^^^^^^
+> 16 | } from "@/components/umicahi-top";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  17 |
+  18 | export default function Home() {
+  19 |   const ran = useRef(false);
+
+Import map: aliased to relative './src/components/umicahi-top' inside of [project]/
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3200/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  614132ms] [ERROR] ./src/app/page.tsx:4:1
+Module not found: Can't resolve '@/components/umicahi-top'
+   2 |
+   3 | import { useEffect, useRef } from "react";
+>  4 | import {
+     | ^^^^^^^
+>  5 |   Episode,
+     | ^^^^^^^^^^
+>  6 |   FixedRecruitBnr,
+     | ^^^^^^^^^^^^^^^^^^
+>  7 |   Footer,
+     | ^^^^^^^^^
+>  8 |   Header,
+     | ^^^^^^^^^
+>  9 |   Journal,
+     | ^^^^^^^^^^
+> 10 |   LoadOverlay,
+     | ^^^^^^^^^^^^^^
+> 11 |   MainVisual,
+     | ^^^^^^^^^^^^^
+> 12 |   Message,
+     | ^^^^^^^^^^
+> 13 |   News,
+     | ^^^^^^^
+> 14 |   Service,
+     | ^^^^^^^^^^
+> 15 |   Staff,
+     | ^^^^^^^^
+> 16 | } from "@/components/umicahi-top";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  17 |
+  18 | export default function Home() {
+  19 |   const ran = useRef(false);
+
+Import map: aliased to relative './src/components/umicahi-top' inside of [project]/
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3200/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  614134ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3200/?_rsc=wnywt:0
+[  614177ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3200/?_rsc=wnywt:0
+[  614235ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3200/?_rsc=wnywt:0
+[  614249ms] [ERROR] ./src/app/page.tsx:4:1
+Module not found: Can't resolve '@/components/umicahi-top'
+   2 |
+   3 | import { useEffect, useRef } from "react";
+>  4 | import {
+     | ^^^^^^^
+>  5 |   Episode,
+     | ^^^^^^^^^^
+>  6 |   FixedRecruitBnr,
+     | ^^^^^^^^^^^^^^^^^^
+>  7 |   Footer,
+     | ^^^^^^^^^
+>  8 |   Header,
+     | ^^^^^^^^^
+>  9 |   Journal,
+     | ^^^^^^^^^^
+> 10 |   LoadOverlay,
+     | ^^^^^^^^^^^^^^
+> 11 |   MainVisual,
+     | ^^^^^^^^^^^^^
+> 12 |   Message,
+     | ^^^^^^^^^^
+> 13 |   News,
+     | ^^^^^^^
+> 14 |   Service,
+     | ^^^^^^^^^^
+> 15 |   Staff,
+     | ^^^^^^^^
+> 16 | } from "@/components/umicahi-top";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  17 |
+  18 | export default function Home() {
+  19 |   const ran = useRef(false);
+
+Import map: aliased to relative './src/components/umicahi-top' inside of [project]/
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3200/_next/static/chunks/node_modules_next_dist_115brz8._.js:3272
+[  614343ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3200/:0
+[  614565ms] Error: ./src/app/page.tsx:4:1
+Module not found: Can't resolve '@/components/umicahi-top'
+   2 |
+   3 | import { useEffect, useRef } from "react";
+>  4 | import {
+     | ^^^^^^^
+>  5 |   Episode,
+     | ^^^^^^^^^^
+>  6 |   FixedRecruitBnr,
+     | ^^^^^^^^^^^^^^^^^^
+>  7 |   Footer,
+     | ^^^^^^^^^
+>  8 |   Header,
+     | ^^^^^^^^^
+>  9 |   Journal,
+     | ^^^^^^^^^^
+> 10 |   LoadOverlay,
+     | ^^^^^^^^^^^^^^
+> 11 |   MainVisual,
+     | ^^^^^^^^^^^^^
+> 12 |   Message,
+     | ^^^^^^^^^^
+> 13 |   News,
+     | ^^^^^^^
+> 14 |   Service,
+     | ^^^^^^^^^^
+> 15 |   Staff,
+     | ^^^^^^^^
+> 16 | } from "@/components/umicahi-top";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  17 |
+  18 | export default function Home() {
+  19 |   const ran = useRef(false);
+
+Import map: aliased to relative './src/components/umicahi-top' inside of [project]/
+
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found
+
+
+    at <unknown> (Error: ./src/app/page.tsx:4:1)
+    at <unknown> (https://nextjs.org/docs/messages/module-not-found)
+    at Object.getCompilationErrors (file:///Users/remmakoga/Workspace/irodori-website/site/node_modules/next/dist/server/dev/hot-reloader-turbopack.js:1189:59)
+    at DevBundlerService.getCompilationError (file:///Users/remmakoga/Workspace/irodori-website/site/node_modules/next/dist/server/lib/dev-bundler-service.js:44:55)
+    at DevServer.getCompilationError (file:///Users/remmakoga/Workspace/irodori-website/site/node_modules/next/dist/server/dev/next-dev-server.js:719:42)
+    at DevServer.findPageComponents (file:///Users/remmakoga/Workspace/irodori-website/site/node_modules/next/dist/server/dev/next-dev-server.js:689:43)
+    at async DevServer.renderErrorToResponseImpl (file:///Users/remmakoga/Workspace/irodori-website/site/node_modules/next/dist/server/base-server.js:1745:26)
+[  614567ms] [ERROR] ./src/app/page.tsx:4:1
+Module not found: Can't resolve '@/components/umicahi-top'
+   2 |
+   3 | import { useEffect, useRef } from "react";
+>  4 | import {
+     | ^^^^^^^
+>  5 |   Episode,
+     | ^^^^^^^^^^
+>  6 |   FixedRecruitBnr,
+     | ^^^^^^^^^^^^^^^^^^
+>  7 |   Footer,
+     | ^^^^^^^^^
+>  8 |   Header,
+     | ^^^^^^^^^
+>  9 |   Journal,
+     | ^^^^^^^^^^
+> 10 |   LoadOverlay,
+     | ^^^^^^^^^^^^^^
+> 11 |   MainVisual,
+     | ^^^^^^^^^^^^^
+> 12 |   Message,
+     | ^^^^^^^^^^
+> 13 |   News,
+     | ^^^^^^^
+> 14 |   Service,
+     | ^^^^^^^^^^
+> 15 |   Staff,
+     | ^^^^^^^^
+> 16 | } from "@/components/umicahi-top";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  17 |
+  18 | export default function Home() {
+  19 |   const ran = useRef(false);
+
+Import map: aliased to relative './src/components/umicahi-top' inside of [project]/
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3200/_next/static/chunks/node_modules_next_dist_0u_w_5s._.js:1945
+[  614629ms] [ERROR] ./src/app/page.tsx:4:1
+Module not found: Can't resolve '@/components/umicahi-top'
+   2 |
+   3 | import { useEffect, useRef } from "react";
+>  4 | import {
+     | ^^^^^^^
+>  5 |   Episode,
+     | ^^^^^^^^^^
+>  6 |   FixedRecruitBnr,
+     | ^^^^^^^^^^^^^^^^^^
+>  7 |   Footer,
+     | ^^^^^^^^^
+>  8 |   Header,
+     | ^^^^^^^^^
+>  9 |   Journal,
+     | ^^^^^^^^^^
+> 10 |   LoadOverlay,
+     | ^^^^^^^^^^^^^^
+> 11 |   MainVisual,
+     | ^^^^^^^^^^^^^
+> 12 |   Message,
+     | ^^^^^^^^^^
+> 13 |   News,
+     | ^^^^^^^
+> 14 |   Service,
+     | ^^^^^^^^^^
+> 15 |   Staff,
+     | ^^^^^^^^
+> 16 | } from "@/components/umicahi-top";
+     | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  17 |
+  18 | export default function Home() {
+  19 |   const ran = useRef(false);
+
+Import map: aliased to relative './src/components/umicahi-top' inside of [project]/
+
+Import traces:
+  Client Component Browser:
+    ./src/app/page.tsx [Client Component Browser]
+    ./src/app/page.tsx [Server Component]
+
+  Client Component SSR:
+    ./src/app/page.tsx [Client Component SSR]
+    ./src/app/page.tsx [Server Component]
+
+https://nextjs.org/docs/messages/module-not-found @ http://localhost:3200/_next/static/chunks/node_modules_next_dist_0u_w_5s._.js:1945
